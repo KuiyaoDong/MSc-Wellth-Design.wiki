@@ -1,2 +1,13 @@
 Welcome to the MSc-Wellth-Design wiki!
-dfnidf [ff ff](sfsaffa)
+The wellth design project will be divided into serval parts.
+
+(1) [Group Meeting](Group Meeting) 
+Record all the meeting events we have.
+
+
+(2) [Learning Record](Learning Record)
+
+Sav
+
+(3) [Work uploaded](Work uploaded)
+
