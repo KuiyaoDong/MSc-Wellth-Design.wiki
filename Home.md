@@ -1,7 +1,7 @@
 Welcome to the MSc-Wellth-Design wiki!
 The wellth design project will be divided into serval parts.
 
-(1) [Group Meeting](Group Meeting) 
+(1) [Group Meeting](Group Meeting)   [Work uploaded](Work uploaded)
 Record all the meeting events we have.
 
 
